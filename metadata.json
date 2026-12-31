@@ -1,0 +1,6 @@
+{
+  "name": "Tic-Tac-Toe Forehead Edit",
+  "description": "Realistic forehead Tic-Tac-Toe photo edit viewer with before-and-after comparison and download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
